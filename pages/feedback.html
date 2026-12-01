@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliar | CAC Report</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><a
+            href="index.html" class="logo">CAC Report</a><button class="hamburger"
+            aria-label="Menu"><span></span><span></span><span></span></button>
+        <nav class="navigation">
+            <a href="home.html">Início</a>
+            <a href="about.html">Sobre</a>
+            <a href="feedback.html">Avaliar</a>
+            <a href="complaint.html">Denunciar</a>
+            <a href="admin.html">Admin</a>
+            <a href="../index.html" class="btnlogin-popup">Entrar</a>
+        </nav>
+        <div class="nav-overlay"></div>
+    </header>
+    <main class="conteiner-contato">
+        <section id="Feedback">
+            <div class="complaint-title">Avalie, sugira e compartilhe boas ideias</div>
+            <div class="complaint-subtitle">Nem todo registro precisa ser uma denúncia. Use este espaço para contribuir
+                com uma convivência escolar mais saudável.</div>
+            <div id="feedback-login-required" class="complaint-notice complaint-notice-anon">⚠️ Faça <a
+                    href="../index.html">login</a> para enviar sua contribuição.</div>
+            <form class="feedback-form complaint-form form-disabled">
+                <div class="form-group"><label for="categoria">Tipo de contribuição</label><select id="categoria"
+                        required>
+                        <option value="" selected disabled>Selecione...</option>
+                        <option value="avaliacao">Avaliação da convivência escolar</option>
+                        <option value="sugestao">Sugestão de melhoria</option>
+                        <option value="elogio">Elogio ou relato positivo</option>
+                        <option value="atividade">Ideia de atividade ou campanha</option>
+                    </select></div>
+                <div class="form-group"><label for="nota">Nota para a convivência atual</label><select id="nota"
+                        required>
+                        <option value="" selected disabled>Selecione...</option>
+                        <option value="1">1 - Precisa melhorar muito</option>
+                        <option value="2">2 - Precisa melhorar</option>
+                        <option value="3">3 - Regular</option>
+                        <option value="4">4 - Boa</option>
+                        <option value="5">5 - Muito boa</option>
+                    </select></div>
+                <div class="form-group"><label for="mensagem">Mensagem</label><textarea id="mensagem" minlength="10"
+                        placeholder="Conte sua sugestão, avaliação ou experiência positiva..." required></textarea>
+                </div><label class="check-row"><input type="checkbox" id="feedback-protegido"> Exibir minha identidade
+                    como protegida</label><button type="submit" class="btn-submit">Enviar contribuição</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">© 2026 CAC Report — Projeto escolar.</footer>
+    <script src="../js/script.js"></script>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/feedback.js"></script>
+</body>
+
+</html>

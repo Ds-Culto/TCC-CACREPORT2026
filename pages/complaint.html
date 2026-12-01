@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denunciar | CAC Report</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><a
+            href="index.html" class="logo">CAC Report</a><button class="hamburger"
+            aria-label="Menu"><span></span><span></span><span></span></button>
+        <nav class="navigation">
+            <a href="home.html">Início</a>
+            <a href="about.html">Sobre</a>
+            <a href="feedback.html">Avaliar</a>
+            <a href="complaint.html">Denunciar</a>
+            <a href="admin.html">Admin</a>
+            <a href="../index.html" class="btnlogin-popup">Entrar</a>
+        </nav>
+        <div class="nav-overlay"></div>
+    </header>
+    <main class="conteiner-contato">
+        <section id="Complaint">
+            <div class="complaint-title">Registrar denúncia responsável</div>
+            <div class="complaint-subtitle">Para reduzir denúncias falsas, é necessário entrar na conta e apresentar uma
+                prova. Sua identidade pode permanecer protegida durante a análise.</div>
+            <div id="login-required" class="complaint-notice complaint-notice-anon">⚠️ Faça <a
+                    href="../index.html">login</a> para enviar uma denúncia.</div>
+            <div id="login-notice" class="complaint-notice complaint-notice-logged" style="display:none">✅ Você está
+                logado. A denúncia será vinculada internamente à sua conta para evitar abusos.</div>
+            <form class="complaint-form form-disabled">
+                <div class="form-group"><label for="tipo">Tipo de denúncia</label><select id="tipo" required>
+                        <option value="" selected disabled>Selecione...</option>
+                        <option value="bullying">Bullying</option>
+                        <option value="racismo">Racismo ou injúria racial</option>
+                        <option value="violencia">Violência física ou verbal</option>
+                        <option value="assedio">Assédio</option>
+                        <option value="discriminacao">Outra discriminação</option>
+                        <option value="outro">Outro</option>
+                    </select></div>
+                <div class="form-group"><label for="relato">Descreva o ocorrido</label><textarea id="relato"
+                        minlength="20" placeholder="Explique o que aconteceu com detalhes..." required></textarea></div>
+                <div class="form-group"><label for="prova-imagem">Imagem da prova</label><input type="file"
+                        id="prova-imagem" accept="image/jpeg,image/png,image/webp"><small>JPG, PNG ou WEBP. A imagem
+                        será compactada para funcionar no plano gratuito.</small></div>
+                <div class="form-group"><label for="prova-link">Ou link externo da prova</label><input type="url"
+                        id="prova-link" placeholder="https://..."><small>Use este campo para vídeo, PDF ou documento
+                        armazenado em um link seguro.</small></div><label class="check-row"><input type="checkbox"
+                        id="identidade-protegida" checked> Exibir minha identidade como protegida durante a
+                    análise</label><button type="submit" class="btn-submit">Enviar denúncia com prova</button>
+            </form>
+            <div class="safety-note"><b>Uso consciente:</b> denúncias falsas, spam ou conteúdo ofensivo podem gerar
+                advertência, suspensão ou bloqueio da conta.</div>
+        </section>
+    </main>
+    <footer class="site-footer">© 2026 CAC Report — Projeto escolar.</footer>
+    <script src="../js/script.js"></script>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/complaint.js"></script>
+</body>
+
+</html>

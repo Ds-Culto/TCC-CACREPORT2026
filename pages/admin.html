@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | CAC Report</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><a
+            href="index.html" class="logo">CAC Report</a><button class="hamburger"
+            aria-label="Menu"><span></span><span></span><span></span></button>
+        <nav class="navigation">
+            <a href="home.html">Início</a>
+            <a href="about.html">Sobre</a>
+            <a href="feedback.html">Avaliar</a>
+            <a href="complaint.html">Denunciar</a>
+            <a href="admin.html">Admin</a>
+            <a href="../index.html" class="btnlogin-popup">Entrar</a>
+        </nav>
+        <div class="nav-overlay"></div>
+    </header>
+    <main class="admin-main">
+        <h1>Painel de moderação</h1>
+        <div id="admin-gate" class="complaint-notice complaint-notice-anon">Verificando permissão...</div>
+        <section id="admin-panel" style="display:none">
+            <h2>Denúncias recentes</h2>
+            <div id="complaints-list" class="admin-grid"></div>
+            <h2>Avaliações e sugestões</h2>
+            <div id="feedback-list" class="admin-grid"></div>
+            <h2>Contas e moderação</h2>
+            <div id="users-list" class="admin-grid"></div>
+        </section>
+    </main>
+    <footer class="site-footer">© 2026 CAC Report — Área administrativa.</footer>
+    <script src="../js/script.js"></script>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/admin.js"></script>
+</body>
+
+</html>
